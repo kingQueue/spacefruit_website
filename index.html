@@ -52,13 +52,13 @@
         <article class="feature-card"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M15 29V10a4 4 0 0 1 8 0v19a9 9 0 1 1-8 0Z"/><path d="M19 17v17m13-15c0 5 10 5 10 0 0-3-5-9-5-9s-5 6-5 9Z"/></svg><h3>A little more garden context.</h3><p>Temperature and humidity readings add local environmental context alongside the camera and motion sensors.</p><p class="feature-how"><strong>How it works</strong> The onboard environmental sensor samples the air around the robot. These readings describe local conditions; they don’t measure soil moisture.</p></article>
       </div>
       <section class="garden-scene" id="garden-scene" aria-labelledby="garden-scene-heading">
-        <div class="scene-toolbar"><h3 id="garden-scene-heading">Step into the garden.</h3><div class="scene-actions"><button id="scene-reset" type="button">Reset view</button><button id="scene-fullscreen" type="button">Fullscreen</button></div></div>
+        <div class="scene-toolbar"><h3 id="garden-scene-heading">Step into the garden.</h3><div class="scene-actions"><button id="scene-playback" type="button" disabled>Play animation</button><button id="scene-reset" type="button">Reset view</button><button id="scene-fullscreen" type="button">Fullscreen</button></div></div>
         <div class="scene-stage">
           <p class="scene-help" id="scene-help">Drag to rotate 360° · scroll or pinch to zoom</p>
-          <model-viewer id="spacefruit-garden" src="assets/models/spacefruit-floating-garden.glb" poster="assets/models/spacefruit-garden-poster.webp" alt="An interactive floating garden island with a cloud-white and sage Spacefruit robot, raised vegetable beds, a garden shed, fruit tree and pergola. Rotate to explore it from every side." aria-describedby="scene-help" camera-controls touch-action="pan-y" camera-orbit="35deg 65deg 115%" camera-target="0m 0.6m 0m" field-of-view="32deg" min-camera-orbit="auto 8deg 65%" max-camera-orbit="auto 110deg 220%" shadow-intensity="0.8" shadow-softness="1" exposure="1.1" interaction-prompt="none" loading="lazy" reveal="auto"></model-viewer>
+          <model-viewer id="spacefruit-garden" src="assets/models/spacefruit-garden-in-motion.glb" poster="assets/models/garden-in-motion-poster.webp" alt="Seven Spacefruit robots tend crop rows, harvest tomatoes and change tools on a floating garden island." aria-describedby="scene-help" camera-controls touch-action="pan-y" camera-orbit="16deg 54deg 105%" camera-target="0m 0.4m 2.1m" field-of-view="32deg" min-camera-orbit="auto 8deg 24%" max-camera-orbit="auto 110deg 220%" shadow-intensity="0.8" shadow-softness="1" exposure="1.1" interaction-prompt="none" loading="lazy" reveal="auto"></model-viewer>
           <p class="scene-status" id="scene-status" role="status">Loading the 3D garden…</p>
         </div>
-        <noscript><img src="assets/models/spacefruit-garden-poster.webp" alt="Rendered Spacefruit robot in a floating garden island" width="1400" height="1100"></noscript>
+        <noscript><img src="assets/models/garden-in-motion-poster.webp" alt="Rendered Spacefruit robot in a floating garden island" width="1400" height="1100"></noscript>
       </section>
     </section>
     <section class="tools-section" id="tools"><div class="section-wrap">

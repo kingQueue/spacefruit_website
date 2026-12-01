@@ -4,10 +4,9 @@
   "creatorLinksUrl": "https://linktr.ee/lutherwardle",
   "founderName": "The maker behind Spacefruit",
   "founderRole": "Building a little help for the garden.",
-  "storyIntro": "What stops people from having their own gardens?",
+  "storyIntro": "Why can't we all have fresh food all the time?",
   "storyParagraphs": [
-    "That’s the idea I’m exploring with Spacefruit. I’m building a modular garden robot, starting with the details that make useful work possible: an arm, a camera and tools that can change with the task.",
-    "This is a project in progress. I want to share the real process, from CAD and 3D-printed parts to assembly, testing and the changes that come next.",
-    "The ambition is simple: technology that makes room for people, plants and a little more possibility."
+    "That’s the standard we're challenging with Spacefruit. We're building a modular garden & gathering robot, starting with the jobs every person does in their own garden.",
+    "Our goal is to automate the production of fresh produce for everyday people. No pesticides, no unnecessary fertilizer, no extra hours spent weeding and pruning your garden. Just your own food, grown in your community."
   ]
 }

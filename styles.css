@@ -146,3 +146,10 @@ body.bio-page{padding:0}
 .bio-article{max-width:46rem;margin:0 auto;padding:clamp(3rem,8vw,7rem) 1.5rem}
 .bio-article h1{font-size:clamp(3.2rem,8vw,6rem);margin-bottom:2.25rem}
 .bio-article article>p:not(.eyebrow){font-size:clamp(1.05rem,2vw,1.22rem);line-height:1.75;margin-bottom:1.35em}
+
+.engineering{padding-block:clamp(3.5rem,7vw,6rem)}
+.engineering-notes{display:grid;grid-template-columns:minmax(12rem,1fr) minmax(0,2fr);margin-top:2rem}
+.engineering-notes dt,.engineering-notes dd{margin:0;border-top:1px solid var(--line);padding:1.4rem 0}
+.engineering-notes dt{font-size:1.2rem;font-weight:650;padding-right:2rem}
+.engineering-notes dd{max-width:68ch;line-height:1.65}
+@media(max-width:700px){.engineering-notes{display:block}.engineering-notes dt{padding-bottom:.35rem}.engineering-notes dd{border:0;padding-top:0}}
